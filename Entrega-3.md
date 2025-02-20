@@ -12,7 +12,7 @@
 
 ### Escenario 2:
 ![Diagrama Funcional C C](https://github.com/user-attachments/assets/7db70ee0-0a66-45f9-b3d4-06888b2ad281)
-[Diagrama Funcional C C](https://github.com/user-attachments/assets/7db70ee0-0a66-45f9-b3d4-06888b2ad281)
+[Diagrama Escenario 2](https://github.com/user-attachments/assets/7db70ee0-0a66-45f9-b3d4-06888b2ad281)
 
 
 ## Escalabilidad 
