@@ -9,6 +9,12 @@
 ![Diagrama Escenario 1](https://github.com/user-attachments/assets/17ef3a0f-982a-4262-b782-178a998d06cf)
 [Diagrama Escenario 1](https://github.com/user-attachments/assets/17ef3a0f-982a-4262-b782-178a998d06cf)
 
+
+### Escenario 2:
+![Diagrama Funcional C C](https://github.com/user-attachments/assets/7db70ee0-0a66-45f9-b3d4-06888b2ad281)
+[Diagrama Funcional C C](https://github.com/user-attachments/assets/7db70ee0-0a66-45f9-b3d4-06888b2ad281)
+
+
 # Implementación de servicio 
 
 
