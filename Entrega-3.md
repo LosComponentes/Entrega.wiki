@@ -25,6 +25,16 @@
 [Diagrama segemntado](https://github.com/user-attachments/assets/14260717-faf5-48e8-83cf-c7736516b96c)
 
 
+## Interoperabilidad
+
+### Escenario 1: 
+
+![Template escenario 1 interoperabilidad](https://github.com/user-attachments/assets/a905ddf5-265b-4401-9f67-84a9ab73d307)
+
+![Diagrama Funcional C C (3)](https://github.com/user-attachments/assets/48458eef-b711-49a7-a82d-f77ef158b246)
+[Diagrama Funcional C C (3)](https://github.com/user-attachments/assets/48458eef-b711-49a7-a82d-f77ef158b246)
+
+
 # Implementación de servicio 
 
 
