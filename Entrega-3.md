@@ -4,7 +4,7 @@
 
 ### Escenario 1: Anonimización de los datos en Data Partneship 
 
-![Template escenario de calidad](https://github.com/user-attachments/assets/33ee9214-4f93-485e-b8ca-e79dc5040c4b)
+![Template escenario 1 seguridad](https://github.com/user-attachments/assets/33ee9214-4f93-485e-b8ca-e79dc5040c4b)
 
 ![Diagrama Escenario 1](https://github.com/user-attachments/assets/17ef3a0f-982a-4262-b782-178a998d06cf)
 [Diagrama Escenario 1](https://github.com/user-attachments/assets/17ef3a0f-982a-4262-b782-178a998d06cf)
@@ -13,6 +13,16 @@
 ### Escenario 2:
 ![Diagrama Funcional C C](https://github.com/user-attachments/assets/7db70ee0-0a66-45f9-b3d4-06888b2ad281)
 [Diagrama Funcional C C](https://github.com/user-attachments/assets/7db70ee0-0a66-45f9-b3d4-06888b2ad281)
+
+
+## Escalabilidad 
+
+### Escenario 1: Escalabilidad en el almacenamiento de grandes volúmenes de datos médicos
+
+![Template escenario 1 escalabilidad](https://github.com/user-attachments/assets/b1e83443-6044-4858-ba61-2056d779a7b8)
+
+![Diagrama segemntado](https://github.com/user-attachments/assets/14260717-faf5-48e8-83cf-c7736516b96c)
+[Diagrama segemntado](https://github.com/user-attachments/assets/14260717-faf5-48e8-83cf-c7736516b96c)
 
 
 # Implementación de servicio 
