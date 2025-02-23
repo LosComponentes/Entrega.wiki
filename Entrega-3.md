@@ -21,8 +21,8 @@
 
 ![Template escenario 1 escalabilidad](https://github.com/user-attachments/assets/b1e83443-6044-4858-ba61-2056d779a7b8)
 
-![Diagrama segemntado](https://github.com/user-attachments/assets/14260717-faf5-48e8-83cf-c7736516b96c)
-[Diagrama segemntado](https://github.com/user-attachments/assets/14260717-faf5-48e8-83cf-c7736516b96c)
+![Diagrama](https://github.com/user-attachments/assets/ed6c54e5-6c3b-4dbc-a1aa-76323bec93cb)
+[Diagrama](https://github.com/user-attachments/assets/14260717-faf5-48e8-83cf-c7736516b96c)
 
 
 ## Interoperabilidad
