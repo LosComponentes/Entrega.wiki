@@ -34,6 +34,14 @@
 ![Diagrama](https://github.com/user-attachments/assets/ed6c54e5-6c3b-4dbc-a1aa-76323bec93cb)
 [Diagrama](https://github.com/user-attachments/assets/14260717-faf5-48e8-83cf-c7736516b96c)
 
+### Escenario 2: Escalabilidad en las peticiones para la descarga de los datos por los clientes
+
+![Template Escenario](https://github.com/user-attachments/assets/76a7a231-35d9-4f46-86d2-10f2a507f2fa)
+
+### Escenario 3: Escalabilidad en ejecución de script de eliminación de datos sensibles (anonimización)
+
+![Template Escenario](https://github.com/user-attachments/assets/0cdbe1e1-4de3-4dff-88f7-dbefe4b02d51)
+
 
 ## Interoperabilidad
 
