@@ -75,7 +75,7 @@ Vamos a implementar el serivcio de imagenes médicas y sus metadatos, basandonos
 
 
 ![VistaInformacionFlujoObtenerDatos-New drawio (1)](https://github.com/user-attachments/assets/818fe09d-48f8-420a-b684-86adc4279538)
-
+[VistaInformacionFlujoObtenerDatos-New drawio (1)](https://github.com/user-attachments/assets/818fe09d-48f8-420a-b684-86adc4279538)
 
 # Presentación Entrega 3
 
