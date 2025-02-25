@@ -37,6 +37,8 @@
 ### Escenario 2: Escalabilidad en las peticiones para la descarga de los datos por los clientes
 
 ![Template Escenario](https://github.com/user-attachments/assets/76a7a231-35d9-4f46-86d2-10f2a507f2fa)
+![FuncionalModulo](https://github.com/user-attachments/assets/fc423733-4412-4340-90ef-a9c4371f67cd)
+[Diagrama Escalabilidad 2](https://github.com/user-attachments/assets/fc423733-4412-4340-90ef-a9c4371f67cd)
 
 ### Escenario 3: Escalabilidad en ejecución de script de eliminación de datos sensibles (anonimización)
 
@@ -79,4 +81,5 @@ Vamos a implementar el serivcio de imagenes médicas y sus metadatos, basandonos
 
 # Presentación Entrega 3
 
-Este es el pptx de la entrega 3 usando el template de la entrega
+Este es el pptx de la entrega 3 usando el template de la entrega:
+https://uniandes-my.sharepoint.com/:p:/g/personal/m_estradag_uniandes_edu_co/EW7Txaquv5VNv6gAq_3F8WQBVE7jBWlL3Hy7j-ZuxgUnXA?e=09QKtf
