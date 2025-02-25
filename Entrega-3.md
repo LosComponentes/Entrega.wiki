@@ -83,3 +83,8 @@ Vamos a implementar el serivcio de imagenes médicas y sus metadatos, basandonos
 
 Este es el pptx de la entrega 3 usando el template de la entrega:
 https://uniandes-my.sharepoint.com/:p:/g/personal/m_estradag_uniandes_edu_co/EW7Txaquv5VNv6gAq_3F8WQBVE7jBWlL3Hy7j-ZuxgUnXA?e=09QKtf
+
+# Video
+
+
+[Video](https://uniandes-my.sharepoint.com/:v:/g/personal/m_estradag_uniandes_edu_co/ESe8Sk8jrXdKiHhW0nMQyqIBOTfF5pD1PBrWsawZXCB05Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=2Tkd8F )
