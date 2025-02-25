@@ -42,19 +42,39 @@
 
 ![Template Escenario](https://github.com/user-attachments/assets/0cdbe1e1-4de3-4dff-88f7-dbefe4b02d51)
 
+![Diagrama](https://github.com/user-attachments/assets/5b8821ba-f832-4bab-a909-6eb2af279801)
+[Diagrama](https://github.com/user-attachments/assets/5b8821ba-f832-4bab-a909-6eb2af279801)
+
 
 ## Interoperabilidad
 
-### Escenario 1: 
+### Escenario 1: Integración con sistemas de hospitales y laboratorios
 
 ![Template escenario 1 interoperabilidad](https://github.com/user-attachments/assets/a905ddf5-265b-4401-9f67-84a9ab73d307)
 
 ![Diagrama Funcional C C (3)](https://github.com/user-attachments/assets/48458eef-b711-49a7-a82d-f77ef158b246)
 [Diagrama Funcional C C (3)](https://github.com/user-attachments/assets/48458eef-b711-49a7-a82d-f77ef158b246)
 
+### Escenario 2: Almacenar archivos estructurados en la nube
+
+![Template Escenario](https://github.com/user-attachments/assets/fca5a30d-f2c9-4283-9f28-5d2dd1840a3e)
+
+![Diagrama](https://github.com/user-attachments/assets/09a8e3dc-f55b-4302-ae60-dc9d57680fb1)
+[Diagrama](https://github.com/user-attachments/assets/09a8e3dc-f55b-4302-ae60-dc9d57680fb1)
+
+### Escenario 3: Modelo de inteligencia artificial 
+
+![Template Escenario](https://github.com/user-attachments/assets/8f7f02d3-28ed-490e-a205-66d852ddcce9)
+
+![Diagrama](https://github.com/user-attachments/assets/b6df1fb7-4309-404c-a511-141adb43a22f)
+[Diagrama](https://github.com/user-attachments/assets/b6df1fb7-4309-404c-a511-141adb43a22f)
 
 # Implementación de servicio 
 
+Vamos a implementar el serivcio de imagenes médicas y sus metadatos, basandonos en este diagrama:
+
+
+![VistaInformacionFlujoObtenerDatos-New drawio (1)](https://github.com/user-attachments/assets/818fe09d-48f8-420a-b684-86adc4279538)
 
 
 # Presentación Entrega 3
