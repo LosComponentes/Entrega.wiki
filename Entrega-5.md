@@ -9,4 +9,8 @@
 # Modificaciones a puntos de vista
 
 ## Punto de vista de información
+![image](https://github.com/user-attachments/assets/9c808f2a-cde5-4c8f-8f89-4b91a3fd897a)
+
+## Diagrama Componentes&Conector C&C
+![image](https://github.com/user-attachments/assets/64f94d39-8a8c-4cdb-960e-aa6a93bad43d)
 
