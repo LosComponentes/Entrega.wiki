@@ -1,9 +1,5 @@
 # Video
 
-# Resultados cualitativos y cuantitativos
-
-# Conclusiones
-
 # Nuevo diagrama de mapas de contexto TO-BE
 ![image](https://github.com/user-attachments/assets/d059b594-f325-429e-9579-e3cba4ac0d68)
 
